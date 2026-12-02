@@ -37,9 +37,7 @@ Robust Conditional Wald Inference for Over-Identified IV (with [David S. Lee](ht
 
 [//]: # (Valid Wald Inference with Many Weak Instruments (November 2023) [Draft](https://arxiv.org/abs/2311.15932)) 
 
-[//]: # (The Dynamic Allocation of Public Housing: Policy and Spillovers
-(with [Andrew Ferdowsian](https://ferdowsian.net/) and [Kwok-Hao Lee](https://kwokhao.io/)) (January 2024)
-[Latest Draft](https://www.econometricsociety.org/regional-activities/conference-papers/view/269/63)) 
+[//]: # (The Dynamic Allocation of Public Housing: Policy and Spillovers (with [Andrew Ferdowsian](https://ferdowsian.net/) and [Kwok-Hao Lee](https://kwokhao.io/)) (January 2024) [Latest Draft](https://www.econometricsociety.org/regional-activities/conference-papers/view/269/63)) 
 
 
 ## Publications
